@@ -1,0 +1,5 @@
+
+# Videos renderizados (se entregan aparte)
+*.mp4
+*.mov
+frames/

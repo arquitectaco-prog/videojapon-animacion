@@ -5,7 +5,13 @@ Análisis de la técnica de animación, las transiciones y los efectos de videos
 | Video | Duración | Estilo | Análisis |
 |---|---|---|---|
 | En Japón ningún coche duerme en la calle | 53 s | 2.5D: coches 3D sobre fondos ilustrados en capas, muchos cortes secos | [video1-japon-coches](video1-japon-coches/README.md) |
-| Gira el pie y dibuja un 6 | 51.5 s | 2.5D: zapatilla y mano 3D + cuerpo holográfico, cámara continua | [video2-pie-mano](video2-pie-mano/README.md) |
+| Gira el pie y dibuja un 6 | 51.5 s | 2.5D: zapatilla y mano 3D + cuerpo holográfico, cámara continua | [video2-pie-mano](video2-pie-mano/README.md) · [plantilla](video2-pie-mano/plantilla.md) |
+
+## Generar un video nuevo con un estilo
+
+En una sesión de Claude con este repositorio, pide:
+
+> Haz un video sobre **[tema]** usando la plantilla de `video2-pie-mano/plantilla.md`.
 
 ## Lo que tienen en común
 
